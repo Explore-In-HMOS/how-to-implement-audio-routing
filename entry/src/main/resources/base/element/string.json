@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Audio routing codelab" },
+    { "name": "EntryAbility_desc", "value": "Shows how to discover, monitor and switch audio output devices" },
+    { "name": "EntryAbility_label", "value": "Audio Routing" }
+  ]
+}
